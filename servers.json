@@ -3,22 +3,22 @@
         {
             "name": "SideStore",
             "address": "https://ani.sidestore.io",
-            "kind": 0
+            "kind": 2
         },
         {
             "name": "SideStore (.app)",
             "address": "https://ani.sidestore.app",
-            "kind": 0
+            "kind": 2
         },
         {
             "name": "SideStore (.zip)",
             "address": "https://ani.sidestore.zip",
-            "kind": 0
+            "kind": 2
         },
         {
             "name": "SideStore (.xyz)",
             "address": "https://ani.846969.xyz",
-            "kind": 0
+            "kind": 2
         },
         {
             "name": "SideStore (New)",
